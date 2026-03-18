@@ -7,7 +7,8 @@ namespace BtkAkademi.Controllers
     {
         public IActionResult Index()
         {
-            return View();
+            var model = Repository.Applications;
+            return View("Index", model);
         }
         public IActionResult Apply()
         {
